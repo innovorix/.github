@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="248" viewBox="0 0 920 248" role="img" aria-labelledby="title detail">
+  <title id="title">Innovorix product paths</title>
+  <desc id="detail">Campus operations, WhatsApp collaboration and Android alerts</desc>
+  <style>
+    .card{fill:#14252f;stroke:#315461}.title{font:600 24px system-ui,sans-serif;fill:#eff9f6}.copy{font:16px system-ui,sans-serif;fill:#b8d0cc}.rail{fill:none;stroke:#315461;stroke-width:2}.pulse{stroke:#69dec0;stroke-width:2;stroke-dasharray:18 282;animation:travel 7s linear infinite}
+    @keyframes travel{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
+    @media(prefers-reduced-motion:reduce){.pulse{animation:none}}
+  </style>
+  <rect width="920" height="248" rx="16" fill="#0b1821"/>
+  <path class="rail" d="M56 53H865"/><path class="pulse" d="M56 53H865"/>
+  <g fill="#69dec0"><circle cx="165" cy="53" r="5"/><circle cx="460" cy="53" r="5"/><circle cx="755" cy="53" r="5"/></g>
+  <path class="rail" d="M165 60V88M460 60V88M755 60V88"/>
+  <g>
+    <rect class="card" x="29" y="88" width="272" height="125" rx="10"/>
+    <text class="title" x="50" y="132">Innovorix</text>
+    <text class="copy" x="50" y="167">Attendance to report cards</text>
+  </g>
+  <g>
+    <rect class="card" x="324" y="88" width="272" height="125" rx="10"/>
+    <text class="title" x="345" y="132">Baileys Gateway</text>
+    <text class="copy" x="345" y="167">Linked numbers to team replies</text>
+  </g>
+  <g>
+    <rect class="card" x="619" y="88" width="272" height="125" rx="10"/>
+    <text class="title" x="640" y="132">Spotwire</text>
+    <text class="copy" x="640" y="167">Place events to Android alerts</text>
+  </g>
+</svg>
